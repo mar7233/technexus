@@ -1,5 +1,7 @@
 # TECHNEXUS: Road Safety AI
 
+[![CI](https://github.com/mar7233/technexus/actions/workflows/ci.yml/badge.svg)](https://github.com/mar7233/technexus/actions/workflows/ci.yml)
+
 > 🚧 **In development.** This project was built for the Teknofest competition and I am still improving it.
 
 TECHNEXUS watches in-car and dashcam video and reports what happens: who is driving, what the driver is doing, and which vehicle it is. The output is a JSON file in the competition's format.
